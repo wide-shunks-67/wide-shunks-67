@@ -30,15 +30,15 @@ A webcam prototype using MediaPipe landmarks and a Random Forest for a small set
 
 `Python` · `OpenCV` · `MediaPipe` · `scikit-learn`
 
+### [Plant-Vision Dataset Overlap Audit](https://github.com/wide-shunks-67/Plant-Vision)
+A notebook-based computer-vision data-quality study using exact and perceptual hashes to investigate duplicate images across plant-disease datasets. It audits dataset overlap; it is not a disease classifier.
+
+`Python` · `Pandas` · `Pillow` · `ImageHash`
+
 ### [ScholarFlow](https://github.com/wide-shunks-67/ScholarFlow)
 A browser-based workspace for finding research mentors, preparing outreach, planning research preparation, and tracking applications. Included as a product and research-workflow project.
 
 `JavaScript` · `HTML` · `CSS` · `localStorage`
-
-### [Disease Prediction Pipeline](https://github.com/wide-shunks-67/disease-prediction-pipeline)
-A scikit-learn workflow comparing a decision tree and an SVM, with preprocessing fitted on the training split and recall included in evaluation.
-
-`Python` · `scikit-learn` · `pandas` · `NumPy`
 
 ---
 
