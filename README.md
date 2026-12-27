@@ -44,14 +44,13 @@ A browser-based workspace for finding research mentors, preparing outreach, plan
 
 ## Technical toolkit
 
-- **Languages:** Python, C++, JavaScript
+- **Languages:** Python, C++, JavaScript, R
 - **Machine learning and data:** scikit-learn, pandas, NumPy
-- **NLP and deep learning:** TensorFlow/Keras, Hugging Face Transformers
+- **NLP and deep learning:** TensorFlow/Keras, Hugging Face Transformers, Pytorch
 - **Computer vision:** OpenCV, MediaPipe
 - **Backend and retrieval:** FastAPI, PostgreSQL, pgvector, Gemini, Cohere
 - **Web:** HTML, CSS, React
 
-These tools are listed from the projects in this profile; project-specific stacks are shown above.
 
 ## Research interests
 
