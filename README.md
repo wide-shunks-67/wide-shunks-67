@@ -25,6 +25,11 @@ A three-class review sentiment project comparing a custom Bidirectional LSTM wit
 
 `Python` · `TensorFlow/Keras` · `Hugging Face` · `pandas`
 
+### [Real-time ISL Hand-Gesture Prototype](https://github.com/wide-shunks-67/Real-time-ISL-tracker)
+A webcam prototype using MediaPipe landmarks and a Random Forest for a small set of static hand poses. The repository includes collection and training scripts; you need to collect samples and train the model locally before running inference.
+
+`Python` · `OpenCV` · `MediaPipe` · `scikit-learn`
+
 ### [ScholarFlow](https://github.com/wide-shunks-67/ScholarFlow)
 A browser-based workspace for finding research mentors, preparing outreach, planning research preparation, and tracking applications. Included as a product and research-workflow project.
 
