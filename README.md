@@ -1,157 +1,71 @@
-<div align="center">
+# Ansh Tayal
 
-<!-- Hero Banner Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=220&section=header&text=Ansh%20Tayal&fontSize=60&fontAlignY=38&desc=AI%20Specialist%20%7C%20Intelligent%20Backend%20Architect%20%7C%20Competitive%20Programmer&descAlignY=58&descSize=19&theme=tokyonight" width="100%" />
+**AI/ML engineering · NLP · Computer vision**
 
-<!-- Typing SVG Effect -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=620&lines=B.Tech+(Hons.)+CSE+(AI)+%40+CSVTU+Bhilai;Specialist+on+Codeforces+(1405)+%7C+1816+LeetCode;President%2C+ACE+(Competitive+Programming+Club);Building+Scalable+FastAPI+Backends+%26+ML+Pipelines" alt="Typing SVG" />
-</a>
+I’m a computer science (AI) undergraduate at CSVTU, Bhilai, interested in building machine-learning systems that are practical, measurable, and clear about their limits. My recent work spans retrieval-augmented generation, applied ML, NLP, and vision-based interaction.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ansh-tayal-439b1b31a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:anshtayal02@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/wide-shunks-67/"><img src="https://img.shields.io/badge/LeetCode-1816-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="https://codeforces.com/profile/wideshunks-67"><img src="https://img.shields.io/badge/Codeforces-1405%20(Specialist)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://www.codechef.com/users/wide_shunks_67"><img src="https://img.shields.io/badge/CodeChef-1545-C57B2C?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
-</p>
-
-</div>
+[Email](mailto:anshtayal02@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ansh-tayal-439b1b31a/) · [GitHub activity](https://github.com/wide-shunks-67?tab=overview)
 
 ---
 
-### 👨‍💻 Quick Snapshot
+## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎓 Academics & Leadership</h4>
-      <ul>
-        <li><b>Degree:</b> B.Tech (Hons.) in CSE (AI) @ CSVTU Bhilai (2024–2028)</li>
-        <li><b>CGPA:</b> 8.86 / 10.0 &nbsp;|&nbsp; <b>3rd Sem SPI:</b> 9.43</li>
-        <li><b>Role:</b> President, <b>ACE</b> (Campus Competitive Programming Club)</li>
-        <li><b>Focus:</b> Deep Learning Optimization, Asynchronous Microservices & MLOps</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏆 Algorithmic Milestones</h4>
-      <ul>
-        <li><b>800+</b> Algorithmic problems solved across platforms</li>
-        <li><b>Codeforces:</b> 1405 (Specialist)</li>
-        <li><b>LeetCode:</b> 1816 (Top percentile)</li>
-        <li><b>CodeChef:</b> 1545 (2★)</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### [Hybrid RAG · Document Intelligence Engine](https://github.com/wide-shunks-67/Hybrid-RAG-Engine)
+PDF question answering with hybrid PostgreSQL search, reciprocal-rank fusion, reranking, and citation checks. Includes an evaluation script for retrieval and refusal behavior.
 
----
+\`Python\` · \`FastAPI\` · \`PostgreSQL\` · \`pgvector\` · \`Gemini\` · \`Cohere\`
 
-### 🚀 Featured Engineering Projects
+### [MindMetric](https://github.com/wide-shunks-67/MindMetric)
+A machine-learning demo that estimates a student wellness score from lifestyle inputs, with a scikit-learn model behind a FastAPI endpoint and a small web interface. Educational prototype; not a clinical assessment.
 
-<table>
-  <thead>
-    <tr>
-      <th width="32%">Project</th>
-      <th width="48%">Description & Highlights</th>
-      <th width="20%">Links</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>HireAI</b><br><sub>AI-Powered Career Platform</sub></td>
-      <td>Full-stack async platform parsing & optimizing resumes with <b>Google Gemini AI</b>. Built with <b>FastAPI</b>, <b>React</b>, and <b>PostgreSQL (Supabase)</b> with JWT auth & SQLAlchemy ORM.</td>
-      <td>
-        <a href="https://hire-ai-beta-two.vercel.app">🌐 Live Demo</a><br>
-        <a href="https://github.com/wide-shunks-67/HireAI">💻 Repository</a>
-      </td>
-    </tr>
-    <tr>
-      <td><b>CraftOptima</b><br><sub>Optimization & Analytics App</sub></td>
-      <td>Modern end-to-end full-stack web application designed for workflow automation, analytics, and operational efficiency.</td>
-      <td>
-        <a href="https://craftoptima.vercel.app">🌐 Live Demo</a><br>
-        <a href="https://github.com/wide-shunks-67/CraftOptima">💻 Repository</a>
-      </td>
-    </tr>
-    <tr>
-      <td><b>MindMetric</b><br><sub>Wellness & Predictive Tracker</sub></td>
-      <td>Comprehensive analytics dashboard tracking behavioural metrics and patterns with clean responsive data visualization.</td>
-      <td>
-        <a href="https://mindmetric-frontend-henna.vercel.app">🌐 Live Demo</a><br>
-        <a href="https://github.com/wide-shunks-67/MindMetric">💻 Repository</a>
-      </td>
-    </tr>
-    <tr>
-      <td><b>TrailMate</b><br><sub>Adventure & Travel Platform</sub></td>
-      <td>Full-stack responsive travel planning application featuring interactive route generation, real-time coordination, and curated itineraries.</td>
-      <td>
-        <a href="https://trailmate-frontend.vercel.app">🌐 Live Demo</a><br>
-        <a href="https://github.com/wide-shunks-67/TrailMate">💻 Repository</a>
-      </td>
-    </tr>
-  </tbody>
-</table>
+\`Python\` · \`scikit-learn\` · \`FastAPI\` · \`pandas\` · \`HTML/CSS/JavaScript\`
+
+### [Sentiment Analysis Model](https://github.com/wide-shunks-67/Sentiment-Analysis-Model)
+A three-class review sentiment project comparing a custom Bidirectional LSTM with a pretrained Hugging Face sentiment pipeline.
+
+\`Python\` · \`TensorFlow/Keras\` · \`Hugging Face\` · \`pandas\`
+
+### [ScholarFlow](https://github.com/wide-shunks-67/ScholarFlow)
+A browser-based workspace for finding research mentors, preparing outreach, planning research preparation, and tracking applications. Included as a product and research-workflow project.
+
+\`JavaScript\` · \`HTML\` · \`CSS\` · \`localStorage\`
+
+### [Disease Prediction Pipeline](https://github.com/wide-shunks-67/disease-prediction-pipeline)
+A scikit-learn workflow comparing a decision tree and an SVM, with preprocessing fitted on the training split and recall included in evaluation.
+
+\`Python\` · \`scikit-learn\` · \`pandas\` · \`NumPy\`
 
 ---
 
-### 🛠️ Tech Stack & Ecosystem
+## Technical toolkit
 
-<div align="center">
+- **Languages:** Python, C++, JavaScript
+- **Machine learning and data:** scikit-learn, pandas, NumPy
+- **NLP and deep learning:** TensorFlow/Keras, Hugging Face Transformers
+- **Computer vision:** OpenCV, MediaPipe
+- **Backend and retrieval:** FastAPI, PostgreSQL, pgvector, Gemini, Cohere
+- **Web:** HTML, CSS, React
 
-<table align="center" width="100%">
-  <tr>
-    <td align="right" width="22%"><b>Languages</b></td>
-    <td align="left">
-      <img src="https://skillicons.dev/icons?i=cpp,c,py,js,ts,html,css" alt="Languages" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right" width="22%"><b>Backend & DB</b></td>
-    <td align="left">
-      <img src="https://skillicons.dev/icons?i=fastapi,flask,react,postgres,supabase,mysql" alt="Backend & DB" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right" width="22%"><b>AI / ML & Data</b></td>
-    <td align="left">
-      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,pandas,numpy" alt="AI / ML" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right" width="22%"><b>DevOps & Tools</b></td>
-    <td align="left">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,jupyter" alt="DevOps & Tools" />
-    </td>
-  </tr>
-</table>
+These tools are listed from the projects in this profile; project-specific stacks are shown above.
 
-</div>
+## Research interests
+
+Grounded retrieval and evaluation · applied NLP · computer vision · accessible vision systems · reliable ML deployment
+
+## Current learning
+
+Improving evaluation and reproducibility for applied ML projects, and exploring retrieval quality and vision-based interaction through hands-on prototypes.
+
+## Coding practice
+
+- [LeetCode](https://leetcode.com/u/wide-shunks-67/)
+- [Codeforces](https://codeforces.com/profile/wideshunks-67)
+- [CodeChef](https://www.codechef.com/users/wide_shunks_67)
+
+## Activity
+
+Browse my [repositories](https://github.com/wide-shunks-67?tab=repositories) and [contribution activity](https://github.com/wide-shunks-67?tab=overview).
 
 ---
 
-### 📊 GitHub Analytics
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=wide-shunks-67&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" alt="GitHub Stats" />
-      </td>
-      <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wide-shunks-67&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top Languages" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="https://streak-stats.demolab.com?user=wide-shunks-67&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Streak" />
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=100&section=footer" width="100%" />
-</div>
+For research or internship conversations: [anshtayal02@gmail.com](mailto:anshtayal02@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ansh-tayal-439b1b31a/)
