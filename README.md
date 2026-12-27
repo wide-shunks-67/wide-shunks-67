@@ -13,27 +13,27 @@ I’m a computer science (AI) undergraduate at CSVTU, Bhilai, interested in buil
 ### [Hybrid RAG · Document Intelligence Engine](https://github.com/wide-shunks-67/Hybrid-RAG-Engine)
 PDF question answering with hybrid PostgreSQL search, reciprocal-rank fusion, reranking, and citation checks. Includes an evaluation script for retrieval and refusal behavior.
 
-\`Python\` · \`FastAPI\` · \`PostgreSQL\` · \`pgvector\` · \`Gemini\` · \`Cohere\`
+`Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini` · `Cohere`
 
 ### [MindMetric](https://github.com/wide-shunks-67/MindMetric)
 A machine-learning demo that estimates a student wellness score from lifestyle inputs, with a scikit-learn model behind a FastAPI endpoint and a small web interface. Educational prototype; not a clinical assessment.
 
-\`Python\` · \`scikit-learn\` · \`FastAPI\` · \`pandas\` · \`HTML/CSS/JavaScript\`
+`Python` · `scikit-learn` · `FastAPI` · `pandas` · `HTML/CSS/JavaScript`
 
 ### [Sentiment Analysis Model](https://github.com/wide-shunks-67/Sentiment-Analysis-Model)
 A three-class review sentiment project comparing a custom Bidirectional LSTM with a pretrained Hugging Face sentiment pipeline.
 
-\`Python\` · \`TensorFlow/Keras\` · \`Hugging Face\` · \`pandas\`
+`Python` · `TensorFlow/Keras` · `Hugging Face` · `pandas`
 
 ### [ScholarFlow](https://github.com/wide-shunks-67/ScholarFlow)
 A browser-based workspace for finding research mentors, preparing outreach, planning research preparation, and tracking applications. Included as a product and research-workflow project.
 
-\`JavaScript\` · \`HTML\` · \`CSS\` · \`localStorage\`
+`JavaScript` · `HTML` · `CSS` · `localStorage`
 
 ### [Disease Prediction Pipeline](https://github.com/wide-shunks-67/disease-prediction-pipeline)
 A scikit-learn workflow comparing a decision tree and an SVM, with preprocessing fitted on the training split and recall included in evaluation.
 
-\`Python\` · \`scikit-learn\` · \`pandas\` · \`NumPy\`
+`Python` · `scikit-learn` · `pandas` · `NumPy`
 
 ---
 
