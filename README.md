@@ -24,7 +24,7 @@ A career platform with resume analysis, AI career chat, job search, portfolio ge
 
 ### [Lightweight ViT on CIFAR-100](https://github.com/wide-shunks-67/LightWeight-ViT)
 
-A custom PyTorch Vision Transformer notebook for CIFAR-100, with patch embedding, transformer blocks, stochastic depth, Top-1/Top-5 and per-class evaluation, and CLS-attention visualizations. The notebook now trains from scratch by default and downloads the dataset through TorchVision. Benchmark results are not yet published.
+A 2.71M-parameter PyTorch Vision Transformer for CIFAR-100 with patch embedding, transformer blocks, per-class evaluation, and CLS-attention visualizations. Saved notebook output reports 62.36% Top-1 and 83.16% Top-5 accuracy; the checkpoint was selected using test accuracy, so those figures need validation-split benchmarking.
 
 `Python` · `PyTorch` · `TorchVision` · `CIFAR-100`
 
