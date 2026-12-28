@@ -11,26 +11,29 @@ I’m a B.Tech CSE (AI) student at CSVTU, Bhilai, interested in practical machin
 ## Selected work
 
 ### [Hybrid RAG · Document Intelligence Engine](https://github.com/wide-shunks-67/Hybrid-RAG-Engine)
+
 PDF question answering with hybrid PostgreSQL search, reciprocal-rank fusion, reranking, and citation checks. Includes an evaluation script for retrieval and refusal behavior.
 
 `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini` · `Cohere`
 
 ### [HireAI](https://github.com/wide-shunks-67/HireAI) · [Live demo](https://hire-ai-beta-two.vercel.app/)
+
 A career platform with resume analysis, AI career chat, job search, portfolio generation, cover letters, and interview preparation.
 
 `Python` · `FastAPI` · `React` · `PostgreSQL` · `Gemini`
 
-### [MindMetric](https://github.com/wide-shunks-67/MindMetric) · [Live demo](https://mindmetric-frontend-henna.vercel.app/)
-A machine-learning demo that estimates a student wellness score from lifestyle inputs, with a scikit-learn model behind a FastAPI endpoint and a small web interface. Educational prototype; not a clinical assessment.
+### [Lightweight ViT on CIFAR-100](https://github.com/wide-shunks-67/LightWeight-ViT)
 
-`Python` · `scikit-learn` · `FastAPI` · `pandas` · `HTML/CSS/JavaScript`
+A custom PyTorch Vision Transformer notebook for CIFAR-100, with patch embedding, transformer blocks, stochastic depth, Top-1/Top-5 and per-class evaluation, and CLS-attention visualizations. The notebook now trains from scratch by default and downloads the dataset through TorchVision. Benchmark results are not yet published.
+
+`Python` · `PyTorch` · `TorchVision` · `CIFAR-100`
 
 ---
 
 ## Technical toolkit
 
 - **Languages:** Python, C++, JavaScript
-- **Machine learning and data:** scikit-learn, pandas, NumPy
+- **Machine learning and data:** scikit-learn, pandas, NumPy, PyTorch
 - **Backend and retrieval:** FastAPI, PostgreSQL, pgvector, Gemini, Cohere
 - **Web:** React, HTML, CSS
 
