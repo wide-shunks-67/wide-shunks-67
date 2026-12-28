@@ -12,19 +12,19 @@ I’m a B.Tech CSE (AI) student at CSVTU, Bhilai, interested in practical machin
 
 ### [Hybrid RAG · Document Intelligence Engine](https://github.com/wide-shunks-67/Hybrid-RAG-Engine)
 
-PDF question answering with hybrid PostgreSQL search, reciprocal-rank fusion, reranking, and citation checks. Includes an evaluation script for retrieval and refusal behavior.
+I built this PDF question-answering system with hybrid PostgreSQL search, reciprocal-rank fusion, reranking, and citation checks. I also added an evaluation script for retrieval and refusal behavior.
 
 `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini` · `Cohere`
 
 ### [HireAI](https://github.com/wide-shunks-67/HireAI) · [Live demo](https://hire-ai-beta-two.vercel.app/)
 
-A career platform with resume analysis, AI career chat, job search, portfolio generation, cover letters, and interview preparation.
+I built HireAI as a career platform for resume analysis, AI career chat, job search, portfolio generation, cover letters, and interview preparation.
 
 `Python` · `FastAPI` · `React` · `PostgreSQL` · `Gemini`
 
 ### [Lightweight ViT on CIFAR-100](https://github.com/wide-shunks-67/LightWeight-ViT)
 
-A 2.71M-parameter PyTorch Vision Transformer for CIFAR-100 with patch embedding, transformer blocks, per-class evaluation, and CLS-attention visualizations. Saved notebook output reports 62.36% Top-1 and 83.16% Top-5 accuracy; the checkpoint was selected using test accuracy, so those figures need validation-split benchmarking.
+I built a 2.71M-parameter Vision Transformer in PyTorch and trained it on CIFAR-100. The notebook includes per-class evaluation and CLS-attention visualizations. My saved run shows 62.36% Top-1 and 83.16% Top-5 accuracy. I chose the checkpoint using test accuracy, so I still need to rerun the evaluation with a validation split for a fair benchmark.
 
 `Python` · `PyTorch` · `TorchVision` · `CIFAR-100`
 
